@@ -1,0 +1,20 @@
+{
+  "title": "Character Creator",
+  "subtitle": "Create your wedding avatar",
+  "download": "Download",
+  "sections": {
+    "appearance": "Appearance",
+    "clothing": "Clothing"
+  },
+  "rows": {
+    "skin": "Skin",
+    "hair": "Hair",
+    "beard": "Beard",
+    "top": "Top",
+    "bottom": "Bottom",
+    "shoes": "Shoes"
+  },
+  "buttons": {
+    "name": "Your name"
+  }
+}

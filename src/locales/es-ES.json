@@ -1,0 +1,20 @@
+{
+  "title": "Creador de Personaje",
+  "subtitle": "crea tu avatar para la boda",
+  "download": "Descargar",
+  "sections": {
+    "appearance": "Apariencia",
+    "clothing": "Vestimenta"
+  },
+  "rows": {
+    "skin": "Piel",
+    "hair": "Pelo",
+    "beard": "Barba",
+    "top": "Superior",
+    "bottom": "Inferior",
+    "shoes": "Zapatos"
+  },
+  "buttons": {
+    "name": "Tu nombre"
+  }
+}
